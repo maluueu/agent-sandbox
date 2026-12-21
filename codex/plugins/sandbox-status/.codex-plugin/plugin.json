@@ -1,0 +1,5 @@
+{
+  "name": "sandbox-status",
+  "version": "1.0.0",
+  "description": "Tell Codex and the operator whether the session runs inside agent-sandbox."
+}
